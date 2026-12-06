@@ -736,52 +736,59 @@
         }
       },
       {
-        "when": "bongo_hand_left_opened",
+        "when": "bongo_bongo_closed",
         "model": {
           "type": "model",
-          "model": "block/bongo_hand_left_opened"
+          "model": "block/bongo_bongo_closed"
         }
       },
       {
-        "when": "bongo_hand_left_closed",
+        "when": "bongo_bongo_opened",
         "model": {
           "type": "model",
-          "model": "block/bongo_hand_left_closed"
+          "model": "block/bongo_bongo_opened"
         }
       },
       {
-        "when": "bongo_hand_right_opened",
+        "when": "bongo_bongo_left_opened",
         "model": {
           "type": "model",
-          "model": "block/bongo_hand_right_opened"
+          "model": "block/bongo_bongo_left_opened"
         }
       },
       {
-        "when": "bongo_hand_right_closed",
+        "when": "bongo_bongo_left_closed",
         "model": {
           "type": "model",
-          "model": "block/bongo_hand_right_closed"
+          "model": "block/bongo_bongo_left_closed"
         }
       },
       {
-        "when": "bongo_body_opened",
+        "when": "bongo_bongo_left_stun",
         "model": {
           "type": "model",
-          "model": "block/bongo_body_opened"
+          "model": "block/bongo_bongo_left_stun"
         }
       },
       {
-        "when": "bongo_body_closed",
+        "when": "bongo_bongo_right_opened",
         "model": {
           "type": "model",
-          "model": "block/bongo_body_closed"
+          "model": "block/bongo_bongo_right_opened"
         }
       },
       {
-        "when": "bongo_tail",
+        "when": "bongo_bongo_right_closed",
         "model": {
           "type": "model",
-          "model": "block/bongo_tail"
+          "model": "block/bongo_bongo_right_closed"
+        }
+      },
+      {
+        "when": "bongo_bongo_right_stun",
+        "model": {
+          "type": "model",
+          "model": "block/bongo_bongo_right_stun"
         }
       },
       {
