@@ -22,6 +22,20 @@
         }
       },
       {
+        "when": "crystal_switch_ceiling_off",
+        "model": {
+          "type": "model",
+          "model": "block/crystal_switch_ceiling_off"
+        }
+      },
+      {
+        "when": "crystal_switch_ceiling_on",
+        "model": {
+          "type": "model",
+          "model": "block/crystal_switch_ceiling_on"
+        }
+      },
+      {
         "when": "freezard_full",
         "model": {
           "type": "model",
@@ -187,6 +201,13 @@
         "model": {
           "type": "model",
           "model": "block/navi_green"
+        }
+      },
+      {
+        "when": "light_beam",
+        "model": {
+          "type": "model",
+          "model": "block/light_beam"
         }
       }
     ]
